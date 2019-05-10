@@ -1,4 +1,3 @@
-# Immortality  
 ![Immortality](https://github.com/bravo-is/Nibbles-and-Bits/blob/master/Immortality/images/Immortality1.jpg)  
 
 ## The public sphere  
